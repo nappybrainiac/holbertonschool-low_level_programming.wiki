@@ -24,3 +24,4 @@ The following projects were completed as part of the curriculum set by Holberton
 * [[The shortest distance between two points is a straight line.|The shortest distance between two points is a straight line]]
 * [[Without libraries, what have we? We have no past and no future.|Without libraries, what have we? We have no past and no future.]]
 
+![bitmoji](https://render.bitstrips.com/v2/cpanel/9666040-116314035_1-s4-v1.png?palette=1&width=246)
