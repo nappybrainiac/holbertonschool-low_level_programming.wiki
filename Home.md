@@ -4,7 +4,7 @@ The following projects were completed as part of the curriculum set by Holberton
 ##Table of Contents
 ---
 * [[Arrays are not pointers: The spoon does not exist.|Arrays are not pointers: The spoon does not exist]]
-* Chemistry is the melody you can play on vibrating strings.
+* [[Chemistry is the melody you can play on vibrating strings.|Chemistry is the melody you can play on vibrating strings]]
 * d.
 * Dreams and dedication are a powerful combination.
 * Hello World.
