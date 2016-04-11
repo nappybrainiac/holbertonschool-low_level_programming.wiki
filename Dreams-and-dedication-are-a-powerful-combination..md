@@ -8,3 +8,15 @@
 * Unless specified otherwise, the standard library has not been used. Any use of functions like printf, puts, etc... is totally forbidden
 
 ---
+
+######1. 0-print_number.c, 0-main.c
+Write a function that takes an integer in parameter and prints it.
+
+######2. 1-print_combination_1.c, 1-main.c
+Write a function that prints - on one line - all possible combinations of single-digit numbers.
+
+######3. 2-print_combination_2.c, 2-main.c
+Write a function that prints - on one line - all possible combinations of two different digits.
+
+######4. 3-print_combination_3.c, 3-main.c
+Write a function that prints - on one line - all possible combinations of three different numbers.
