@@ -7,5 +7,22 @@
 * No more than 5 functions per file
 * Unless specified otherwise, the standard library has not been used. Any use of functions like printf, puts, etc... is totally forbidden
 
+---
 
+######1. 0-concat_strings, 0-main.c
+Write a function that concatenates two strings. The function should work exactly like strcat.
 
+######2. 1-nconcat_strings.c, 0-main.c
+Write a function that concatenates two strings.
+
+######3. 2-string_copy.c, 0-main.c
+Write a function that copies a string.
+
+######4. 3-string_ncopy.c, 0-main.c
+Write a function that copies a string.
+
+######5. 4-strings_compare.c, 0-main.c
+Write a function that compares two strings.
+
+######6. 5-reverse_array.c, 0-main.c
+Write a function that reverses the content of an array of integers.
