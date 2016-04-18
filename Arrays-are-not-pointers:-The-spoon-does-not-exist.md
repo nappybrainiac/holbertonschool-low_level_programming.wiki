@@ -9,17 +9,17 @@
 
 ---
 
-######1. 0-print_string_2.c, 0-main.c
+######1. [0-print_string_2.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/arrays_are_not_pointers_the_spoon_does_not_exist/0-print_string_2.c), 0-main.c
 Write a function that prints one char out of 2 of a string.
 
-######2. 1-print_string_half.c, 1-main.c
+######2. [1-print_string_half.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/arrays_are_not_pointers_the_spoon_does_not_exist/1-print_string_half.c), 1-main.c
 Write a function that prints half of a string.
 
-######3. 2-print_array.c, 2-main.c
+######3. [2-print_array.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/arrays_are_not_pointers_the_spoon_does_not_exist/2-print_array.c), 2-main.c
 Write a function that prints each element of an array of integers.
 
-######4. my_functions.h
+######4. [my_functions.h](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/arrays_are_not_pointers_the_spoon_does_not_exist/my_functions.h)
 This is the header file that contains the definitions for the functions used in the C files.
 
-######5. print_char.c
+######5. [print_char.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/arrays_are_not_pointers_the_spoon_does_not_exist/print_char.c)
 This file is being used in place of printf. It prints out a single character.
