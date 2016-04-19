@@ -9,20 +9,20 @@
 
 ---
 
-######1. 0-concat_strings, 0-main.c
+######1. [0-concat_strings.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/0-contact_strings.c), 0-main.c
 Write a function that concatenates two strings. The function should work exactly like strcat.
 
-######2. 1-nconcat_strings.c, 1-main.c
+######2. [1-nconcat_strings.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/1-nconcat_strings.c), 1-main.c
 Write a function that concatenates two strings.
 
-######3. 2-string_copy.c, 2-main.c
+######3. [2-string_copy.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/2-string_copy.c), 2-main.c
 Write a function that copies a string.
 
-######4. 3-string_ncopy.c, 3-main.c
+######4. [3-string_ncopy.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/3-string_ncopy.c), 3-main.c
 Write a function that copies a string.
 
-######5. 4-strings_compare.c, 4-main.c
+######5. [4-strings_compare.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/4-strings_compare.c), 4-main.c
 Write a function that compares two strings.
 
-######6. 5-reverse_array.c, 5-main.c
+######6. [5-reverse_array.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/chemistry_is_the_melodies_you_can_play_on_vibrating_strings/5-reverse_array.c), 5-main.c
 Write a function that reverses the content of an array of integers.
