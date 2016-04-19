@@ -9,14 +9,17 @@
 
 ---
 
-######1. 0-print_number.c, 0-main.c
+######1. [0-print_number.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/dreams_and_dedication_are_a_powerful_combination/0-print_number.c), 0-main.c
 Write a function that takes an integer in parameter and prints it.
 
-######2. 1-print_combination_1.c, 1-main.c
+######2. [1-print_combination_1.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/dreams_and_dedication_are_a_powerful_combination/1-print_combination_1.c), 1-main.c
 Write a function that prints - on one line - all possible combinations of single-digit numbers.
 
-######3. 2-print_combination_2.c, 2-main.c
+######3. [2-print_combination_2.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/dreams_and_dedication_are_a_powerful_combination/2-print_combination_2.c), 2-main.c
 Write a function that prints - on one line - all possible combinations of two different digits.
 
-######4. 3-print_combination_3.c, 3-main.c
+######4. [3-print_combination_3.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/dreams_and_dedication_are_a_powerful_combination/3-print_combination_3.c), 3-main.c
 Write a function that prints - on one line - all possible combinations of three different numbers.
+
+######5. [4-print_combination_4.c](https://github.com/nappybrainiac/holbertonschool-low_level_programming/blob/master/dreams_and_dedication_are_a_powerful_combination/4-print_combination_4.c), 4-main.c
+Write a function that prints - on one line - all possible combinations of two two-digit numbers.
